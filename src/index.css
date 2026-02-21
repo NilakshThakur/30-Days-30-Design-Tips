@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  
+  /* Vibrant Retro Palette */
+  --color-retro-bg: #FFFCF5;       /* Very Light Cream/White - much brighter */
+  --color-retro-text: #1A1A1A;     /* Sharp Black */
+  --color-retro-primary: #FF4D00;  /* Vibrant International Orange */
+  --color-retro-secondary: #00A896; /* Vibrant Persian Green */
+  --color-retro-accent: #FFD100;   /* Vibrant Gold/Yellow */
+  --color-retro-dark-red: #D90429; /* Punchy Red */
+  --color-retro-teal: #2EC4B6;     /* Bright Teal */
+  --color-retro-light-teal: #CBF3F0; /* Light Mint */
+  --color-retro-orange: #FF9F1C;   /* Bright Orange */
+  --color-retro-rust: #E71D36;     /* Bright Red/Rust */
+}
+
+body {
+  background-color: var(--color-retro-bg);
+  color: var(--color-retro-text);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+.retro-border {
+  border: 2px solid var(--color-retro-text);
+}
+
+.retro-shadow {
+  box-shadow: 4px 4px 0px 0px var(--color-retro-text);
+}
+
+.retro-shadow-sm {
+  box-shadow: 2px 2px 0px 0px var(--color-retro-text);
+}
+
+.retro-shadow-hover:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px var(--color-retro-text);
+}
+
+.retro-shadow-active:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px 0px var(--color-retro-text);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-retro-bg);
+  border-left: 2px solid var(--color-retro-text);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-retro-secondary);
+  border: 2px solid var(--color-retro-text);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-retro-teal);
+}
