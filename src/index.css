@@ -40,6 +40,10 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 2px 2px 0px 0px var(--color-retro-text);
 }
 
+.retro-shadow-hover {
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+
 .retro-shadow-hover:hover {
   transform: translate(-2px, -2px);
   box-shadow: 6px 6px 0px 0px var(--color-retro-text);
@@ -48,6 +52,22 @@ h1, h2, h3, h4, h5, h6 {
 .retro-shadow-active:active {
   transform: translate(2px, 2px);
   box-shadow: 0px 0px 0px 0px var(--color-retro-text);
+}
+
+/* Focus-visible ring for keyboard navigation */
+.focus-ring:focus-visible {
+  outline: 3px solid var(--color-retro-secondary);
+  outline-offset: 2px;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* Custom Scrollbar */
